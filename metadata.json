@@ -1,0 +1,5 @@
+{
+  "name": "Editor de Roteiros da Inko",
+  "description": "Um editor de roteiros de quadrinhos não destrutivo com gerenciamento de páginas/quadros e assistência de IA.",
+  "requestFramePermissions": []
+}
